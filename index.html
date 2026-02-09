@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mačevalački klub Ban Jelačić</title>
+  <meta name="description" content="Mačevalački klub Ban Jelačić – treninzi mačevanja u Pušći" />
+  <link rel="icon" type="image/png" href="mk-ban-jelacic-grb.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: #0b1437; background: #f4f6ff; }
+    a { color: inherit; }
+
+    :root {
+      --plava: #1a2b7a;
+      --zuta: #d6df3a;
+      --tamna: #0b1437;
+      --svijetla: #f4f6ff;
+      --crvena: #c91c1c;
+    }
+
+    header { background: linear-gradient(135deg, var(--plava) 0%, var(--tamna) 100%); color: #fff; }
+    .container { max-width: 1200px; margin: auto; padding: 2rem 1.5rem; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav strong { font-weight: 900; letter-spacing: 1px; }
+    nav a { margin-left: 1.2rem; text-decoration: none; font-weight: 600; opacity: 0.9; }
+    nav a:hover { opacity: 1; text-decoration: underline; }
+
+    .hero { padding: 6rem 1rem 5rem; text-align: center; }
+    .hero h1 { font-size: 3.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 1rem; }
+    .hero p { font-size: 1.3rem; max-width: 800px; margin: auto; opacity: 0.95; }
+
+    .btn { display: inline-block; margin-top: 2rem; padding: 0.9rem 2.2rem; background: var(--zuta); color: var(--tamna); border-radius: 999px; text-decoration: none; font-weight: 800; letter-spacing: 0.5px; }
+    .btn:hover { filter: brightness(0.95); }
+
+    section { padding: 4.5rem 1.5rem; background: #fff; }
+    section.alt { background: var(--svijetla); }
+    section.dark { background: var(--plava); color: #fff; }
+
+    section h2 { font-size: 2.4rem; font-weight: 900; text-align: center; margin-bottom: 2rem; text-transform: uppercase; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
+    .card { background: #fff; padding: 2.2rem; border-radius: 18px; box-shadow: 0 15px 30px rgba(0,0,0,0.12); }
+    section.dark .card { background: #16235f; }
+
+    footer { background: var(--tamna); color: #cfd5ff; text-align: center; padding: 2rem 1rem; font-size: 0.9rem; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:0.8rem;">
+        <img src="mk-ban-jelacic-grb.png" alt="Grb MK Ban Jelačić" style="height:48px;width:auto;" />
+        <strong>MK BAN JELAČIĆ</strong>
+      </div>
+      <div>
+        <a href="#o-nama">O klubu</a>
+        <a href="#trener">Trener</a>
+        <a href="#treninzi">Treninzi</a>
+        <a href="#roditelji">Roditelji</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
+    <div class="hero" style="background: linear-gradient(rgba(11,20,55,0.85), rgba(11,20,55,0.85)), url('https://images.unsplash.com/photo-1599058917212-d750089bc07c'); background-size: cover; background-position: center;">
+      <h1>Mačevanje bez kompromisa</h1>
+      <p>Mačevalački klub Ban Jelačić osnovan je 2020. godine s ciljem stvaranja snažnih sportaša, discipline i pobjedničkog mentaliteta.</p>
+      <a href="#kontakt" class="btn">Dođi na probni trening</a>
+    </div>
+  </div>
+</header>
+
+<section id="o-nama">
+  <div class="container">
+    <h2>O klubu</h2>
+    <p style="max-width:900px;margin:auto;text-align:center;font-size:1.1rem;">
+      Mačevalački klub Ban Jelačić djeluje od 2020. godine i okuplja djecu, mlade i odrasle koji žele trenirati olimpijski sport mačevanje u ozbiljnom, ali motivirajućem okruženju.
+    </p>
+  </div>
+</section>
+
+<section id="trener" class="dark">
+  <div class="container">
+    <h2>Glavni trener</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Vedran Fijolić</h3>
+        <p>Bivši državni prvak i dugogodišnji član hrvatske reprezentacije. Iskustvo s domaćih i međunarodnih natjecanja prenosi na nove generacije mačevalaca.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="treninzi" class="alt">
+  <div class="container">
+    <h2>Treninzi</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Raspored</h3>
+        <p><strong>Ponedjeljak, srijeda, četvrtak</strong><br>
+        19:30 – 21:00</p>
+        <p><strong>Lokacija:</strong><br>Osnovna škola Pušća</p>
+      </div>
+      <div class="card">
+        <h3>Kome je namijenjeno?</h3>
+        <p>Početnicima, rekreativcima i natjecateljima. Nije potrebno prethodno iskustvo u mačevanju.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roditelji" class="dark">
+  <div class="container">
+    <h2>Za roditelje početnika</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Zašto mačevanje?</h3>
+        <p>Mačevanje razvija koncentraciju, samokontrolu, koordinaciju i samopouzdanje. Radi se o sigurnom olimpijskom sportu s jasnim pravilima i naglaskom na fair-play.</p>
+      </div>
+      <div class="card">
+        <h3>Sigurnost i pristup</h3>
+        <p>Treninzi se odvijaju pod stručnim vodstvom bivšeg reprezentativca. Oprema i vježbe prilagođene su dobi i iskustvu djece.</p>
+      </div>
+      <div class="card">
+        <h3>Bez pritiska</h3>
+        <p>Dijete može trenirati rekreativno ili se kasnije uključiti u natjecanja – odluka dolazi prirodno, bez forsiranja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="container">
+    <h2>Česta pitanja roditelja</h2>
+    <div class="grid">
+      <div class="card"><strong>Od koje dobi dijete može krenuti?</strong><p>Preporučena dob je od 7 godina, ali moguć je dogovor ovisno o djetetu.</p></div>
+      <div class="card"><strong>Je li mačevanje sigurno?</strong><p>Da. Koristi se zaštitna oprema, a sport ima stroga sigurnosna pravila.</p></div>
+      <div class="card"><strong>Treba li kupiti opremu odmah?</strong><p>Ne. Klub osigurava opremu za početnike.</p></div>
+      <div class="card"><strong>Je li sport skup?</strong><p>Troškovi su usporedivi s drugim sportovima, bez skrivenih obaveza.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="dark">
+  <div class="container">
+    <h2>Kontakt i prijave</h2>
+    <p style="max-width:800px;margin:auto;text-align:center;font-size:1.1rem;">
+      Zainteresirani ste za mačevanje ili želite upisati dijete? Javite nam se i dogovorite probni trening.
+    </p>
+    <div class="grid" style="margin-top:2rem;">
+      <div class="card">
+        <p><strong>Email:</strong><br>mkbanjelacic@gmail.com</p>
+        <p><strong>Telefon:</strong><br>098 322 066</p>
+        <p><strong>Lokacija treninga:</strong><br>Osnovna škola Pušća</p>
+        <p><strong>Društvene mreže:</strong><br>
+          <a href="https://www.instagram.com/mkbanjelacic" target="_blank">Instagram</a> · 
+          <a href="https://www.facebook.com/profile.php?id=61584130356760" target="_blank">Facebook</a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Prijava za probni trening</h3>
+        <form>
+          <input type="text" placeholder="Ime i prezime" required style="width:100%;padding:0.7rem;margin-bottom:0.6rem;" />
+          <input type="email" placeholder="Email" required style="width:100%;padding:0.7rem;margin-bottom:0.6rem;" />
+          <input type="tel" placeholder="Telefon" style="width:100%;padding:0.7rem;margin-bottom:0.6rem;" />
+          <button type="submit" class="btn">Pošalji prijavu</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mačevalački klub Ban Jelačić</p>
+</footer>
+
+</body>
+</html>
